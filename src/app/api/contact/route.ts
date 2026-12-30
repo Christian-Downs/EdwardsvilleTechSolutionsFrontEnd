@@ -43,7 +43,7 @@ export async function POST(req: Request) {
     `Business: ${business || "-"}`,
     `Email: ${email}`,
     `Phone: ${phone || "-"}`,
-    `Best time to call: ${bestTime || "Any time, Mon-Fri"}`,
+    `Best time to call: ${bestTime || "Any time"}`,
     "",
     message,
   ].join("\n");

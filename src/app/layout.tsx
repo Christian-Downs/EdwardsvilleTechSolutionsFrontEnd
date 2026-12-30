@@ -81,12 +81,6 @@ const jsonLd = {
     { "@type": "City", name: "St. Louis" },
   ],
   priceRange: "$$",
-  openingHoursSpecification: {
-    "@type": "OpeningHoursSpecification",
-    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-    opens: "09:00",
-    closes: "18:00",
-  },
   sameAs: [],
   hasOfferCatalog: {
     "@type": "OfferCatalog",

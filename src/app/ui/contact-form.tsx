@@ -110,7 +110,7 @@ export default function ContactForm() {
             Best time to call
           </label>
           <select id="bestTime" name="bestTime" className="input" value={values.bestTime} onChange={onChange}>
-            <option value="">Any time, Mon–Fri</option>
+            <option value="">Any time</option>
             <option>Mornings</option>
             <option>Around lunch</option>
             <option>Afternoons</option>

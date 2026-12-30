@@ -167,7 +167,7 @@ describe("with SMTP settings", () => {
     expect(subject).toBe("Call request: Pat Owner");
     expect(text).toContain("Business: -");
     expect(text).toContain("Phone: -");
-    expect(text).toContain("Best time to call: Any time, Mon-Fri");
+    expect(text).toContain("Best time to call: Any time");
   });
 
   it("reports a failure when the mail server rejects the message", async () => {
